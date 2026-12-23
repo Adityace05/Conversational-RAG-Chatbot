@@ -74,8 +74,8 @@ RAG-CHATBOT/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/krupalthakre/conversational-rag-chatbot.git
-   cd conversational-rag-chatbot
+   git clone https://github.com/Adityace05/Conversational-RAG-Chatbot/
+   cd Conversational-RAG-Chatbot
    ```
 
 2. **Install dependencies**
